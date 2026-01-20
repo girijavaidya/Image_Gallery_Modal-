@@ -4,8 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Image-Model-04</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <main class="card" role="main" aria-labelledby="title">
+        <header>
+            <div class="logo">
+               IG
+            </div>
+            <h1 id="title">Day 04: Image Gallery with Modal </h1>
+             <p class="lead">A responsive gallery grid with an accessible modal/lightbox, keyboard navigation, and captions.</p>
+      </div>
+        </header>
+
+        <section class="gallery-wrap">
+            <div id="gallery" class="gallery" aria-live="polite">
+
+            </div>
+
+            </section>
+
+            <!--Modal -->
+            <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1">
+            <div class="lightbox-overlay" data-action="close"></div>
+          <div class="lightbox-panel" role="document" aria-labelledby="lbTitle">
+        <button class="lb-close" data-action="close" aria-label="Close (Esc)">✕</button>
+        <button class="lb-prev" data-action="prev" aria-label="Previous (Left arrow)">◀</button>
+        <figure class="lb-figure">
+          <img id="lbImage" src="" alt="" />
+          <figcaption id="lbTitle" class="lb-caption"></figcaption>
+        </figure>
+        <button class="lb-next" data-action="next" aria-label="Next (Right arrow)">▶</button>
+      </div>
+            </div>
+
+    </main>
+    <script src="script.js"></script>
 </body>
 </html>
